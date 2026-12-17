@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eric Wandia | Personal Portfolio & CV</title>
+  <style>
+    :root {
+      --primary: #0f2942;
+      --accent: #1d6fa5;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      max-width: 600px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      padding: 0.7rem 1.4rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: opacity 0.2s;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    nav {
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 0.8rem 1.5rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: var(--primary);
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+    }
+
+    section {
+      background: var(--card);
+      border-radius: 10px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    h2 {
+      color: var(--primary);
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 0.4rem;
+      font-size: 1.4rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.2rem;
+      margin-top: 1rem;
+    }
+
+    .card {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 1.2rem;
+      background: #f8fafc;
+    }
+
+    .card h3 {
+      color: var(--primary);
+      font-size: 1.05rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    ul.skills {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.8rem;
+    }
+
+    ul.skills li {
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 0.4rem 0.9rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Eric Wandia</h1>
+    <p>Graduate in Penology, Correction & Administration | Public Administration, Compliance & Research</p>
+    <a href="#contact" class="btn">Get in Touch</a>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Detail-oriented graduate with a Bachelor of Arts in Penology, Correction and Administration from Moi University. 
+        Experienced in administrative documentation, compliance workflows, data collection, and digital record management. 
+        Passionate about public service, governance, and continuous professional growth.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education & Qualifications</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>B.A. in Penology, Correction & Administration</h3>
+          <p><strong>Moi University</strong></p>
+          <p>Focused on correctional administration, criminology, public policy, and institutional compliance.</p>
+        </div>
+        <div class="card">
+          <h3>Professional & Digital Training</h3>
+          <p><strong>Tax & Compliance Systems</strong></p>
+          <p>Familiar with KRA iTax, eTIMS invoicing workflows, and digital public service portals.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Core Skills</h2>
+      <ul class="skills">
+        <li>Records & Document Management</li>
+        <li>Compliance & Administration</li>
+        <li>Field Research & Data Collection</li>
+        <li>IBM SPSS & Data Analysis</li>
+        <li>MS Office & Linux Environments</li>
+        <li>Report Writing</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Interested in connecting or discussing opportunities? Reach out via email or LinkedIn:</p>
+      <p style="margin-top: 0.8rem;">
+        <strong>Email:</strong> your.email@example.com<br />
+        <strong>LinkedIn:</strong> https://linkedin.com<br />
+        <strong>Location:</strong> Kenya
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Eric Wandia. Hosted on GitHub Pages.
+  </footer>
+
+</body>
+</html>
